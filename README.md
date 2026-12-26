@@ -2,9 +2,9 @@
 
 **An end-to-end business intelligence solution that tracks the student journey from first inquiry to alumni onboarding.**
 
-Built with **Google Looker Studio** and **Microsoft Excel / Google Sheets**.
+Built with **Google Data Studio** and **Microsoft Excel / Google Sheets**.
 
-[![Live Dashboard](https://img.shields.io/badge/Looker%20Studio-View%20Live%20Dashboard-4285F4?style=for-the-badge&logo=googleanalytics&logoColor=white)](https://datastudio.google.com/s/klpAeFMvQks)
+[![Live Dashboard](https://img.shields.io/badge/Data%20Studio-View%20Live%20Dashboard-4285F4?style=for-the-badge&logo=googleanalytics&logoColor=white)](https://datastudio.google.com/s/klpAeFMvQks)
 ![Excel](https://img.shields.io/badge/Microsoft%20Excel-Data%20Modeling-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
@@ -28,7 +28,7 @@ Built with **Google Looker Studio** and **Microsoft Excel / Google Sheets**.
 
 Educational institutions often hold admissions, academic, finance and placement data in separate silos, which makes it hard to see a student's journey as a whole.
 
-This project brings **7 linked datasets** into a single executive dashboard, covering **250 student inquiries** (`STU-2026001` to `STU-2026250`) across 5 programs:
+This project brings **7 linked datasets** into a single 7-page executive dashboard, covering **250 student inquiries** (`STU-2026001` to `STU-2026250`) across 5 programs:
 
 - B.Tech Computer Science
 - B.Tech Data Science
@@ -67,6 +67,7 @@ This project brings **7 linked datasets** into a single executive dashboard, cov
 | 4 | **Semester & Subject Drill-Down** | Program comparisons, grade distribution (`O` to `C`), Semester 1–8 trends, conditionally formatted transcripts |
 | 5 | **Finance & Revenue Bridge** | Fee composition and a collection vs. pending/refund waterfall |
 | 6 | **Placement & Alumni Tracking** | Placement rate, top recruiters, job roles, package comparison, degree and no-dues status |
+| 7 | **[Page 7 name]** | [What this page shows] |
 
 ---
 
