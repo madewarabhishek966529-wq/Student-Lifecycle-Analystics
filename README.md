@@ -18,6 +18,7 @@ Built with **Google Data Studio** and **Microsoft Excel / Google Sheets**.
 - [Objectives](#-objectives)
 - [At a Glance](#-at-a-glance)
 - [Dashboard Pages](#-dashboard-pages)
+- [Key Results](#-key-results)
 - [Financial Insights](#-financial-insights)
 - [Data Architecture](#-data-architecture)
 - [Calculated Fields](#-calculated-fields)
@@ -61,13 +62,26 @@ This project brings **7 linked datasets** into a single 7-page executive dashboa
 
 | # | Page | What It Shows |
 | :---: | :--- | :--- |
-| 1 | **Executive Overview** | Headline KPIs for admissions, active students, finance and placements |
-| 2 | **Admissions & Campus Services** | Conversion funnel, scholarship distribution, hostel and transport opt-ins, LMS onboarding, custom filters |
-| 3 | **Academic Performance & Retention** | Attendance vs. CGPA scatter plot, active backlogs, retention risk segments |
-| 4 | **Semester & Subject Drill-Down** | Program comparisons, grade distribution (`O` to `C`), Semester 1–8 trends, conditionally formatted transcripts |
-| 5 | **Finance & Revenue Bridge** | Fee composition and a collection vs. pending/refund waterfall |
-| 6 | **Placement & Alumni Tracking** | Placement rate, top recruiters, job roles, package comparison, degree and no-dues status |
-| 7 | **[Page 7 name]** | [What this page shows] |
+| 1 | **Inquiries** | Lead sources, program interest, cities, counselor follow-ups, inquiry status |
+| 2 | **Admissions** | Entrance and interview scores, document verification, offer status, scholarships |
+| 3 | **Enrollment & Campus Services** | Program and section split, hostel and transport opt-ins, LMS activation, orientation |
+| 4 | **Academic Performance & Retention** | Attendance, CGPA, active backlogs, retention risk, academic status |
+| 5 | **Finance** | Fee composition, collections, pending dues, refund cases, payment modes |
+| 6 | **Placement & Alumni** | Placement status, recruiters, job roles, packages, degree and no-dues status |
+| 7 | **Semester & Subjects** | Subject marks, attendance, grade distribution, semester-wise trends |
+
+---
+
+## 🏆 Key Results
+
+| Metric | Value |
+| :--- | :--- |
+| Inquiry → Application | 227 of 250 (**90.8%**) |
+| Application → Enrollment | 190 of 227 (**83.7%**) |
+| Average CGPA | **8.59** |
+| High retention risk | **39** of 190 students |
+| Placed | 75 of 91 final-semester graduates (**82.4%**) |
+| Package (placed students) | Average **₹5.85 LPA**, highest **₹10.61 LPA** |
 
 ---
 
